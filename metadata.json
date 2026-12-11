@@ -1,0 +1,8 @@
+{
+  "name": "TalentTrack – HR Attrition & Workforce Analytics",
+  "description": "Turning Workforce Data into Smarter Retention Decisions. Interactive corporate HR attrition analytics dashboard with dynamic filtering, six analytical charts, Context-Insight-Action storytelling, advanced risk analysis, Excel/CSV uploads, and CSV/PDF reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
